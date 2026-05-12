@@ -1,1 +1,1 @@
-sup. feel free to use these freely as i navigate my way onto GIS software. these will record my continual learning outputs.
+heyhey. feel free to use these freely as i go thru GIS software. these will record my continual learning outputs.
